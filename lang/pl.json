@@ -199,7 +199,10 @@
     "ToggleControls": "Przełącznik sterowania",
     "Close": "Zamknij okno"
   },
-  "IMAGE_POPOUT.AltText": "Wyróżniony obraz: obiekt jest nieznany."
+  "IMAGE_POPOUT.AltText": "Wyróżniony obraz: obiekt jest nieznany.",
+  "DIALOG": {
+    "InputQueryWarning": "Wszelkie dane wprowadzone w tym miejscu zostaną udostępnione użytkownikowi \"<strong>{user}</strong>\". Prosimy o zachowanie ostrożności przy udostępnianiu poufnych informacji."
+  }
 },
 
 "AUDIO": {
@@ -600,6 +603,7 @@
   "CannotViewWarning": "Nie masz wystarczających uprawnień, aby wyświetlić te kompendium.",
   "ModifyLocked": "Nie można edytować treści zawartych w tym pakiecie kompendium, ponieważ jest on zablokowany.",
   "ModifyPermissionDenied": "Nie masz uprawnień do modyfikowania tego pakietu kompendium.",
+  "CreatePermissionDenied": "Nie masz uprawnień do utworzenia pakietu kompendium.",
   "OwnershipInheritBelow": "Dziedzicz poniżej",
   "OwnershipReset": "Przywróć domyślne",
   "ART": {
@@ -765,7 +769,7 @@
   "Ctrl": "Ctrl",
   "CtrlAbbr": "CTRL",
   "CtrlClickDrag": "{mod} + Kliknij + Przeciągnij",
-  "Alt": "Alt",
+  "Alt": "ALT",
   "AltClick": "{alt} + Kliknij",
   "AltClickDrag": "{alt} + Kliknij + Przeciągnij",
   "CtrlClick": "{mod} + Kliknij",
@@ -1242,6 +1246,7 @@
   "NoWebGL2": "Twoja przeglądarka nie wspiera renderowania WebGL Wersja 2, a jest to rekomendowane dla Foundry Virtual Tabletop..",
   "BackgroundTextureSize": "Używasz tekstury tła Scene z wymiarami {width}px na {height}px. Jeden albo więcej wymiarów przekracza maksymalny rozmiar tekstury {max}px obsługiwany przez Twoje urządzenie",
   "InvalidAdminCredentials": "Podana nazwa użytkownika lub hasło administratora serwera są nieprawidłowe. Jeśli zapomniałeś skonfigurowanych danych logowania, musisz ręcznie usunąć plik <strong>Config/admin.txt</strong> z lokalizacji danych użytkownika.",
+  "TooManyAdminAttempts": "Odnotowano zbyt wiele nieudanych prób logowania administratora serwera. Spróbuj ponownie za kilka minut.",
   "LoadPackages": "Nie udało się połączyć z serwerem Foundry. Upewnij się, że aplikacja zezwala na połączenia wychodzące.",
   "NoTargetUsersForWhisper": "Nie ma użytkowników docelowych dla tego Szeptu. Sprawdź pisownię albo spróbuj użyć zamiast tego \"/w [Nazwa Użytkownika]\".",
   "CantWhisper": "Nie masz uprawnienia do wysyłania wiadomości prywatnych do innych graczy.",
@@ -1825,7 +1830,17 @@
   "UnlockBar": "Odblokuj pasek szybkiego dostępu",
   "EmptySlot": "Pusty slot {slot}",
   "CannotOverwrite": "Nie można nadpisać tego makra ponieważ pasek szybkiego dostępu jest zablokowany.",
+  "AuthoredBy": "autora",
+  "APPROVAL": {
+    "Approve": "Zatwierdź makro",
+    "Required": "Makro \"{name}\" musi zostać zatwierdzone przez Mistrza Gry, zanim będzie można je uruchomić.",
+    "Risk": "Złośliwy skrypt może zmodyfikować lub usunąć dowolne dane, do których ma dostęp uruchamiający go użytkownik. Zatwierdzaj wyłącznie kod, który sprawdziłeś i który rozumiesz.",
+    "Unapproved": "Ten skrypt makra musi zostać zatwierdzony przez Mistrza Gry, zanim będzie mógł zostać uruchomiony przez innych użytkowników.",
+    "UnknownAuthor": "nieznanego użytkownika ",
+    "Warning": "Zatwierdzenie makra \"<strong>{name}</strong>\", którego autorem jest {author}, pozwala każdemu użytkownikowi posiadającemu odpowiednie uprawnienia na uruchamianie jego kodu we własnym kliencie, w tym również Mistrzom Gry, bez konieczności dodatkowego potwierdzenia."
+  },
   "FIELDS": {
+    "approver.label": "Osoba zatwierdzająca",
     "command.label": "Komenda"
   }
 },
@@ -2019,7 +2034,7 @@
 "SCENE.Activate": "Aktywuj",
 "SCENE.Audio": "Audio",
 "SCENE.BackgroundScale": "Skala sceny",
-"SCENE.BackgroundScaleHint": "Aby zmienić skalę sceny, użyj kombinacji klawiszy SHIFT + kółko myszy lub SHIFT + strzałka w górę i SHIFT + strzałka w dół.",
+"SCENE.BackgroundScaleHint": "Aby dostosować skalę sceny, użyj kombinacji klawiszy SHIFT + kółko przewijania lub SHIFT + strzałka w górę oraz SHIFT + strzałka w dół.",
 "SCENE.CaptureInitialViewPosition": "Przechwycona pozycja płótna jako widok początkowy w formularzu konfiguracji sceny.",
 "SCENE.CurrentLevel": "Obecny poziom",
 "SCENE.Darkness": "Ciemność",
@@ -2057,7 +2072,7 @@
 "SCENE.GridMeasurement": "Pomiar",
 "SCENE.GridMechanics": "Mechanika",
 "SCENE.GridSizeError": "Ta zmiana rozmiaru zmniejszyłaby rozmiar siatki poniżej minimum 50px. Jeśli chcesz zmniejszyć do tego rozmiaru, najpierw zmień na bez siatki i zresetuj nową siatkę po zmianie rozmiaru.",
-"SCENE.GridResizeHint" : "Użyj ALT+pokrętło myszy lub ALT+strzałka w górę i ALT+strzałka w dół, aby dostosować rozmiar siatki.",
+"SCENE.GridResizeHint" : "Aby dostosować rozmiar siatki, użyj kombinacji klawiszy ALT + kółko przewijania lub ALT + strzałka w górę oraz ALT + strzałka w dół.",
 "SCENE.GridPosition": "Przesunięcie sceny",
 "SCENE.GridPositionHint": "Użyj klawiszy strzałek, aby dostosować przesunięcie sceny.",
 "SCENE.GridReset": "Resetuj zmiany",
@@ -3230,6 +3245,7 @@
   "ErrorMustSelectUser": "Aby się zalogować, należy wybrać użytkownika.",
   "ErrorUserDoesNotExist": "Żądany użytkownik, \"{user}\", nie istnieje.",
   "ErrorInvalidPassword": "Wprowadzono nieprawidłowe hasło dla {user}!",
+  "ErrorTooManyAttempts": "Zbyt wiele nieudanych prób logowania dla użytkownika {user}. Spróbuj ponownie za kilka minut.",
   "ErrorBanned": "{user} nie ma uprawnień dostępu dla tego Świata!",
   "LoginSuccess": "Logowanie jako {user} zakończone powodzeniem, dołączanie do gry!",
   "WorldPendingSetup": "Ten świat nie jest jeszcze gotowy. Proszę poczekać, aż Mistrz Gry zaloguje się i zakończy konfigurację, zanim spróbujesz dołączyć."
@@ -3345,7 +3361,7 @@
 "PERMISSION.JournalCreate": "Stwórz notatki",
 "PERMISSION.JournalCreateHint": "Zezwalaj graczom o tej roli na tworzenie nowych wpisów na pasku bocznym dziennika",
 "PERMISSION.MacroScript": "Modyfikowanie makr i wykonywanie zachowań strefy",
-"PERMISSION.MacroScriptHint": "Zezwalaj użytkownikom z tą rolą na używanie makr JavaScript, które uzyskują dostęp do interfejsu API Foundry i wykonywanie Zachowań Skryptu w Strefach Sceny.",
+"PERMISSION.MacroScriptHint": "Zezwól użytkownikom posiadającym tę rolę na tworzenie, aktualizowanie i usuwanie makr JavaScript, które korzystają z interfejsu API Foundry VTT, oraz na uruchamianie skryptów zachowań Strefy.",
 "PERMISSION.ManualRolls": "Wykonywanie ręcznych rzutów",
 "PERMISSION.ManualRollsHint": "Zezwól użytkownikom z tą rolą na ręczne wprowadzanie rzutów.",
 "PERMISSION.MessageWhisper": "Szepcz prywatne wiadomości",
@@ -3895,6 +3911,8 @@
     "empty": "Pusty",
     "visible": "Widoczne dla niektórych graczy",
     "hidden": "Ukryte przed graczami",
+    "attachedToToken": "Przyłączony do tokena",
+    "attachedToHiddenToken": "Przyłączony do ukrytego tokena",
     "locked": "Zablokowane"
   },
   "Filter": {
